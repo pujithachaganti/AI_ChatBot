@@ -1,0 +1,8 @@
+category,question,answer
+Technology,What is Java?,"Java is a popular, object-oriented programming language designed to run on many platforms through the Java Virtual Machine."
+Technology,What is AI?,"Artificial intelligence (AI) is the field of building computer systems that perform tasks associated with human intelligence, such as understanding language or recognizing patterns."
+Technology,What is machine learning?,"Machine learning is a branch of AI where computers learn patterns from examples and use them to make predictions or decisions."
+Programming,What is object-oriented programming?,"Object-oriented programming organizes software around objects that combine data and behavior. Common ideas include classes, encapsulation, inheritance, and polymorphism."
+Programming,What is an API?,An API is a set of rules that lets one software program communicate with another.
+Education,How can I learn Java?,"Start with variables, conditions, loops, methods, and classes. Then build small projects and practice reading and debugging code."
+General,What can you do?,"I can chat, answer the included FAQs about Java and technology, explain a few common topics, and help you explore the FAQ list. Use Help to see examples."
